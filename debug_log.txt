@@ -1,0 +1,153 @@
+2025-10-15 15:58:15 - Array
+(
+    [nama_pelanggan] => skajajk
+    [keterangan] => uahbaja
+    [berat] => 10
+    [tgl_masuk] => 649422
+    [no_telp] => 64946
+    [tgl_keluar] => 644946
+    [paket] => Selimut
+    [alamat] => hshabajjba
+)
+
+2025-10-15 16:05:49 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:05:51 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:05:52 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:05:53 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:05:54 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:06:18 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:10:34 - Array
+(
+)
+
+2025-10-15 16:10:43 - Array
+(
+    [nama_pelanggan] => uwahah
+    [keterangan] => iwjwjwkaia
+
+    [berat] => 61
+    [jenis_paket] => Satu Cucian
+    [tgl_masuk] => 61611616
+    [no_telp] => 31616131
+    [tgl_keluar] => 154561
+    [paket] => Selimut
+    [alamat] => auahah
+)
+
+2025-10-15 16:17:56 - Array
+(
+    [nama_pelanggan] => Rasya Alriza
+    [keterangan] => hbd
+    [berat] => 60
+    [jenis_paket] => Dry Clean
+    [tgl_masuk] => 27/12/2008
+    [no_telp] => +628889216469
+    [tgl_keluar] => 27/12/2025
+    [paket] => Cuci Kering Reguler
+    [alamat] => jl.ohio
+)
+
+2025-10-16 02:08:23 - Array
+(
+    [nama_pelanggan] => ushaja
+    [keterangan] => suhauau
+    [berat] => 64846
+    [jenis_paket] => Dry Clean
+    [tgl_masuk] => 468434
+    [no_telp] => 3494646
+    [tgl_keluar] => 434646
+    [paket] => Cuci Kering Express
+    [alamat] => Jl. Masjid Nurul Hidayah No.30 9, RT.5/RW.6, Cipayung, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13840, Indonesia
+)
+
+2025-10-16 02:33:43 - Array
+(
+    [nama_pelanggan] => irham
+    [keterangan] => ajbaajai
+    [berat] => 40
+    [jenis_paket] => Cuci Komplit
+    [tgl_masuk] => 54843
+    [no_telp] => 38446
+    [tgl_keluar] => 438446
+    [paket] => Cuci Komplit Express
+    [alamat] => jsvaja
+)
+
